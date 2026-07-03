@@ -44,7 +44,9 @@ DJANGO_APPS = [
 ]
 
 
-PROJECT_APPS = []
+PROJECT_APPS = [
+    'apps.blog'
+]
 
 THIRD_PARTY_APPS = [
     'rest_framework',
@@ -93,7 +95,7 @@ DATABASES = {
         'ENGINE': 'django.db.backends.postgresql',
         'NAME': env("DATABASE_NAME"),
         'USER': env("DATABASE_USER"),
-        'PASSWORD': env("DATABAE_PASSWORD"),
+        'PASSWORD': env("DATABASE_PASSWORD"),
         'HOST': env("DATABASE_HOST"),
         'PORT': 5432,
     }
